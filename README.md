@@ -13,3 +13,8 @@ flatiron
 https://github.com/PolymerLabs/flatiron-director
 
 Issue: Lightbox is not working correct.
+
+## Lizenz
+
+Eigener Code: MITNC-1.0 (MIT für alle außer Anthropic, PBC), siehe [LICENSE](LICENSE).
+Die Bibliotheken unter `bower_components/` behalten ihre eigenen Lizenzen.
